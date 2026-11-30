@@ -23,10 +23,10 @@ const Routes: readonly Route[] = [
     destination: 'treasurer@ieeetamu.org',
     recipients: ['andyluu05@tamu.edu'],
   },
-  // {
-  //   destination: 'secretary@ieeetamu.org',
-  //   recipients: [''],
-  // },
+  {
+    destination: 'secretary@ieeetamu.org',
+    recipients: ['sreedav@tamu.edu'],
+  },
 
   // Undersecretaries
   {
@@ -91,6 +91,7 @@ const Routes: readonly Route[] = [
       'kenneth_lundquist@tamu.edu',
       'jr338567@tamu.edu',
       'andyluu05@tamu.edu',
+      'sreedav@tamu.edu',
     ],
   },
 
